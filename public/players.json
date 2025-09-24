@@ -1,0 +1,112 @@
+[
+  {
+    "playerImage": "https://nclcricket.com/wp-content/uploads/2024/09/11-500x500.png",
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playRole": "All-rounder",
+    "rating": 9.5,
+    "bowlingStyle": "Slow Left-arm Orthodox",
+    "battingStyle": "Left-hand Bat",
+    "price": "120000 USD"
+  },
+  {
+    "playerImage": "https://media.crictracker.com/media/featureimage/2019/09/CT_345504.jpg",
+    "playerName": "Tamim Iqbal",
+    "playerCountry": "Bangladesh",
+    "playRole": "Batsman",
+    "rating": 8.7,
+    "bowlingStyle": "N/A",
+    "battingStyle": "Left-hand Bat",
+    "price": "100000 USD"
+  },
+  {
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0FCqa9kcYjPyM4m0D79TAYmlhAXj4vkIBq4L4VkT4w6IYcaoSKeFlvM68cALoxJUtSg0&usqp=CAU",
+    "playerName": "Mustafizur Rahman",
+    "playerCountry": "Bangladesh",
+    "playRole": "Bowler",
+    "rating": 8.9,
+    "bowlingStyle": "Left-arm Fast-medium",
+    "battingStyle": "Left-hand Bat",
+    "price": "110000 USD"
+  },
+  {
+    "playerImage": "https://static-files.cricket-australia.pulselive.com/headshots/288/547-camedia.png",
+    "playerName": "Mahmudullah Riyad",
+    "playerCountry": "Bangladesh",
+    "playRole": "All-rounder",
+    "rating": 8.4,
+    "bowlingStyle": "Right-arm Offbreak",
+    "battingStyle": "Right-hand Bat",
+    "price": "95000 USD"
+  },
+  {
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlb11I3mXlg2Xvc3Oidf_DK7VfFzOZYzT8sA&s",
+    "playerName": "Mashrafe Mortaza",
+    "playerCountry": "Bangladesh",
+    "playRole": "Bowler",
+    "rating": 8.0,
+    "bowlingStyle": "Right-arm Medium-fast",
+    "battingStyle": "Right-hand Bat",
+    "price": "85000 USD"
+  },
+  {
+    "playerImage": "https://images.mykhel.com/webp/images/cricket/players/3/4913.jpg?v=5",
+    "playerName": "Andre Russell",
+    "playerCountry": "West Indies",
+    "playRole": "All-rounder",
+    "rating": 9.1,
+    "bowlingStyle": "Right-arm Fast-medium",
+    "battingStyle": "Right-hand Bat",
+    "price": "200000 USD"
+  },
+  {
+    "playerImage": "https://images.mykhel.com/webp/images/cricket/players/4/4804.jpg?v=5",
+    "playerName": "David Miller",
+    "playerCountry": "South Africa",
+    "playRole": "Batsman",
+    "rating": 8.8,
+    "bowlingStyle": "N/A",
+    "battingStyle": "Left-hand Bat",
+    "price": "130000 USD"
+  },
+  {
+    "playerImage": "https://dmpnews.org/wp-content/uploads/2017/09/91465-gayle22-8-17.jpg",
+    "playerName": "Chris Gayle",
+    "playerCountry": "West Indies",
+    "playRole": "Batsman",
+    "rating": 9.0,
+    "bowlingStyle": "Right-arm Offbreak",
+    "battingStyle": "Left-hand Bat",
+    "price": "180000 USD"
+  },
+  {
+    "playerImage": "https://opinionexpress.in/assets/images/article/kieron-pollard-hangs-his-boots-from-international-cricket-ld.jpeg",
+    "playerName": "Kieron Pollard",
+    "playerCountry": "West Indies",
+    "playRole": "All-rounder",
+    "rating": 8.9,
+    "bowlingStyle": "Right-arm Medium-fast",
+    "battingStyle": "Right-hand Bat",
+    "price": "160000 USD"
+  },
+  {
+    "playerImage": "https://ipltable.in/wp-content/uploads/2024/03/image-45-700x700.jpeg",
+    "playerName": "Faf du Plessis",
+    "playerCountry": "South Africa",
+    "playRole": "Batsman",
+    "rating": 8.6,
+    "bowlingStyle": "N/A",
+    "battingStyle": "Right-hand Bat",
+    "price": "140000 USD"
+  },
+  {
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVvyxhsTeyBI9elNMHwKbNjnrU-yiOix8amQ&s",
+    "playerName": "Lasith Malinga",
+    "playerCountry": "Sri Lanka",
+    "playRole": "Bowler",
+    "rating": 8.5,
+    "bowlingStyle": "Right-arm Fast",
+    "battingStyle": "Right-hand Bat",
+    "price": "125000 USD"
+  }
+]
