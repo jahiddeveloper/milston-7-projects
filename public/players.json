@@ -108,5 +108,15 @@
     "bowlingStyle": "Right-arm Fast",
     "battingStyle": "Right-hand Bat",
     "price": "125000 USD"
+  },
+  {
+    "playerImage": "https://images.mykhel.com//webp/images/cricket/players/8/3788.jpg?v=5",
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playRole": "Batsman",
+    "rating": 9.8,
+    "bowlingStyle": "Right-arm medium",
+    "battingStyle": "Right-handed bat",
+    "price": "155000 USD"
   }
 ]
